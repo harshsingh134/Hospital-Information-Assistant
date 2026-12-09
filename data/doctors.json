@@ -1,0 +1,98 @@
+[
+  {
+    "doctor_id": "DOC-001",
+    "doctor_name": "Dr. Elena Vance",
+    "specialization": "Interventional Cardiologist",
+    "department": "Cardiology",
+    "consultation_timings": "Mon - Fri: 9:00 AM - 2:00 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-002",
+    "doctor_name": "Dr. Marcus Sterling",
+    "specialization": "Non-Invasive Cardiologist",
+    "department": "Cardiology",
+    "consultation_timings": "Mon, Wed, Fri, Sat: 2:00 PM - 7:00 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-003",
+    "doctor_name": "Dr. Priya Nair",
+    "specialization": "Neurologist & Stroke Specialist",
+    "department": "Neurology",
+    "consultation_timings": "Mon - Fri: 10:00 AM - 4:00 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-004",
+    "doctor_name": "Dr. Julian Mercer",
+    "specialization": "Clinical Neurophysiologist",
+    "department": "Neurology",
+    "consultation_timings": "Tue - Sat: 11:00 AM - 5:00 PM",
+    "availability_status": "On Leave"
+  },
+  {
+    "doctor_id": "DOC-005",
+    "doctor_name": "Dr. Hannah Brooks",
+    "specialization": "Orthopedic & Joint Replacement Surgeon",
+    "department": "Orthopedics",
+    "consultation_timings": "Mon - Fri: 9:30 AM - 3:30 PM",
+    "availability_status": "In Surgery"
+  },
+  {
+    "doctor_id": "DOC-006",
+    "doctor_name": "Dr. David Chen",
+    "specialization": "Sports Medicine & Spine Specialist",
+    "department": "Orthopedics",
+    "consultation_timings": "Tue - Sat: 1:00 PM - 6:30 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-007",
+    "doctor_name": "Dr. Sofia Alvarez",
+    "specialization": "General Pediatrician",
+    "department": "Pediatrics",
+    "consultation_timings": "Mon - Sat: 9:00 AM - 2:00 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-008",
+    "doctor_name": "Dr. Noah Bennett",
+    "specialization": "Neonatologist",
+    "department": "Pediatrics",
+    "consultation_timings": "Mon - Fri: 12:00 PM - 6:00 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-009",
+    "doctor_name": "Dr. Samuel Okafor",
+    "specialization": "Emergency Medicine Physician",
+    "department": "Emergency",
+    "consultation_timings": "24/7 Rotating Shift (Day/Night)",
+    "availability_status": "On Duty"
+  },
+  {
+    "doctor_id": "DOC-010",
+    "doctor_name": "Dr. Claire Donovan",
+    "specialization": "Internal Medicine Physician",
+    "department": "General Medicine",
+    "consultation_timings": "Mon - Sat: 8:30 AM - 1:30 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-011",
+    "doctor_name": "Dr. Arjun Kapoor",
+    "specialization": "Pulmonologist & Critical Care Specialist",
+    "department": "Pulmonology",
+    "consultation_timings": "Mon - Fri: 11:00 AM - 5:00 PM",
+    "availability_status": "Available"
+  },
+  {
+    "doctor_id": "DOC-012",
+    "doctor_name": "Dr. Maya Lin",
+    "specialization": "Obstetrician & Gynecologist",
+    "department": "Obstetrics & Gynecology",
+    "consultation_timings": "Mon, Tue, Thu, Sat: 10:00 AM - 4:00 PM",
+    "availability_status": "Available"
+  }
+]

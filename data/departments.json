@@ -1,0 +1,106 @@
+[
+  {
+    "department_id": "DEPT-001",
+    "department_name": "Emergency",
+    "available_services": [
+      "24/7 Trauma Care",
+      "Acute Cardiac & Stroke Stabilization",
+      "Emergency Triage",
+      "Ambulance Dispatch & Resuscitation"
+    ],
+    "floor_location": "Ground Floor, North Wing",
+    "available_beds": 6,
+    "total_beds": 20
+  },
+  {
+    "department_id": "DEPT-002",
+    "department_name": "Cardiology",
+    "available_services": [
+      "ECG & Echocardiography",
+      "Stress Testing",
+      "Cardiac Catheterization",
+      "Heart Failure & Hypertension Management"
+    ],
+    "floor_location": "2nd Floor, East Wing",
+    "available_beds": 8,
+    "total_beds": 28
+  },
+  {
+    "department_id": "DEPT-003",
+    "department_name": "Neurology",
+    "available_services": [
+      "Stroke Care Unit",
+      "EEG & Nerve Conduction Studies",
+      "Epilepsy & Migraine Clinic",
+      "Movement Disorder Management"
+    ],
+    "floor_location": "3rd Floor, East Wing",
+    "available_beds": 5,
+    "total_beds": 20
+  },
+  {
+    "department_id": "DEPT-004",
+    "department_name": "Orthopedics",
+    "available_services": [
+      "Fracture & Trauma Care",
+      "Joint Replacement Surgery",
+      "Sports Injury Rehabilitation",
+      "Arthroscopy & Spine Care"
+    ],
+    "floor_location": "2nd Floor, West Wing",
+    "available_beds": 10,
+    "total_beds": 26
+  },
+  {
+    "department_id": "DEPT-005",
+    "department_name": "Pediatrics",
+    "available_services": [
+      "Well-Child Checkups & Immunizations",
+      "Neonatal Intensive Care (NICU)",
+      "Pediatric Acute Care",
+      "Adolescent Health Counseling"
+    ],
+    "floor_location": "1st Floor, South Wing",
+    "available_beds": 9,
+    "total_beds": 24
+  },
+  {
+    "department_id": "DEPT-006",
+    "department_name": "General Medicine",
+    "available_services": [
+      "Primary Adult Care",
+      "Preventive Health Screenings",
+      "Diabetes & Thyroid Management",
+      "Infectious Disease Consultation"
+    ],
+    "floor_location": "1st Floor, Main Wing",
+    "available_beds": 14,
+    "total_beds": 36
+  },
+  {
+    "department_id": "DEPT-007",
+    "department_name": "Pulmonology",
+    "available_services": [
+      "Pulmonary Function Testing",
+      "Asthma & COPD Clinic",
+      "Bronchoscopy",
+      "Sleep Apnea Evaluation"
+    ],
+    "floor_location": "3rd Floor, West Wing",
+    "available_beds": 7,
+    "total_beds": 18
+  },
+  {
+    "department_id": "DEPT-008",
+    "department_name": "Obstetrics & Gynecology",
+    "available_services": [
+      "Prenatal & Postnatal Care",
+      "Labor & Delivery Suites",
+      "High-Risk Pregnancy Monitoring",
+      "Routine Gynecological Screenings"
+    ],
+    "floor_location": "4th Floor, South Wing",
+    "available_beds": 11,
+    "total_beds": 26
+  }
+]

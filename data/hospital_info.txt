@@ -1,0 +1,31 @@
+Hospital Name: Sunrise Valley Medical Center
+Hospital Address: 450 Maplewood Avenue, Oakridge, Stateville 90001 (Fictional Sample Facility)
+General Contact Number: +1 (555) 014-2800
+Appointment Desk: +1 (555) 014-2820
+Emergency Contact (24/7): +1 (555) 014-2911
+Email: info@sunrisevalleymed.example.org
+Website: https://www.sunrisevalleymed.example.org
+
+Visiting Hours:
+- General Wards: Daily, 10:00 AM - 1:00 PM and 4:00 PM - 8:00 PM
+- Intensive Care Unit (ICU): Daily, 11:00 AM - 12:00 PM and 5:00 PM - 6:00 PM (maximum 2 visitors per patient at a time)
+- Pediatric Ward: Daily, 9:00 AM - 8:00 PM (one parent or guardian permitted 24/7)
+- Emergency Department: 24/7 access for patients; one accompanying attendant allowed in triage
+
+Facilities:
+- 24/7 Emergency & Trauma Care Unit with dedicated ambulance dispatch
+- Intensive Care Unit (ICU) and Cardiac Care Unit (CCU)
+- Diagnostic Imaging Center (MRI, CT Scan, Digital X-Ray, Ultrasound, Echocardiography)
+- Modular Operation Theaters for orthopedic, cardiac, and neurological procedures
+- Outpatient Consultation Clinics across 8 specialized departments
+- In-house Blood Bank and Critical Care Support
+- Wheelchair accessibility, patient parking garage, and cafeteria (Ground Floor, 7:00 AM - 9:00 PM)
+
+Pharmacy Timings:
+- Main Inpatient & Emergency Pharmacy (Ground Floor, Main Lobby): Open 24/7
+- Outpatient Pharmacy (1st Floor, Clinic Wing): Monday - Saturday, 8:00 AM - 9:00 PM; Sunday, 9:00 AM - 5:00 PM
+
+Laboratory Timings:
+- Emergency & STAT Pathology Lab: Open 24/7
+- Routine Sample Collection & Diagnostics Lab (1st Floor, Diagnostics Wing): Monday - Saturday, 6:30 AM - 8:00 PM; Sunday, 7:30 AM - 2:00 PM
+- Report Collection Desk: Daily, 8:00 AM - 8:00 PM (digital reports available via patient portal)
