@@ -2,6 +2,15 @@
 
 A bilingual (English & Hindi) RAG-powered **Hospital Information Assistant** built with **FastAPI**, **Streamlit**, **LangChain**, **ChromaDB**, **SQLite**, and the **Google Gemini API**.
 
+## Live Demo
+
+- **Frontend Application:** https://hospital-info-assistant.onrender.com
+- **Backend API:** https://hospital-info-assistant-api.onrender.com
+- **API Documentation:** https://hospital-info-assistant-api.onrender.com/docs
+- **Backend Health Check:** https://hospital-info-assistant-api.onrender.com/health
+
+> Note: The backend is hosted on Render's free instance and may take a little time to wake up after inactivity.
+
 ## Project Structure
 
 ```text
